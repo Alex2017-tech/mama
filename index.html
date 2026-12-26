@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3ead8">
+  <meta name="description" content="Небольшой сайт-подарок для самой любимой мамы.">
+  <title>Мамочке — с любовью</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="С любовью, маме">
+      <span class="wordmark-heart" aria-hidden="true">♥</span>
+      <span>с любовью,<br>маме</span>
+    </a>
+    <a class="header-link" href="#photos">Наши моменты <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✳</span> для самой любимой</p>
+        <h1>Мамочка,<br>ты — моё<br><em>самое тёплое</em><br>место.</h1>
+        <p class="hero-message">Немного фотографий, воспоминаний и слов, которые хочется говорить тебе каждый день.</p>
+        <a class="hero-button" href="#letter">Открыть моё письмо <span aria-hidden="true">↓</span></a>
+        <p class="handwritten">Я очень тебя люблю <span aria-hidden="true">♡</span></p>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="hero-flower flower-one" aria-hidden="true">✿</div>
+        <div class="hero-photo-frame">
+          <img src="photos/mom-with-flower.png" alt="Мама с розовым цветком в саду">
+          <span class="photo-note">моя любимая<br>улыбка</span>
+        </div>
+        <div class="hero-sticker" aria-hidden="true"><span>♥</span><br>лучшая<br>мама</div>
+        <span class="hero-sparkle sparkle-a" aria-hidden="true">✧</span>
+        <span class="hero-sparkle sparkle-b" aria-hidden="true">✳</span>
+      </div>
+    </section>
+
+    <section class="letter-section" id="letter">
+      <div class="letter-decoration" aria-hidden="true">❦</div>
+      <p class="eyebrow">несколько слов от сердца</p>
+      <h2>Мамочка, спасибо<br>за то, что ты есть.</h2>
+      <div class="letter-copy">
+        <p>Спасибо за твою заботу, доброту и за то, что рядом с тобой всегда спокойно и тепло. Ты умеешь поддержать, рассмешить и сделать даже самый обычный день особенным.</p>
+        <p>Я желаю тебе побольше радостных дней, красивых путешествий, поводов улыбаться и времени на всё, что делает тебя счастливой. Пусть в твоей жизни будет столько же тепла, сколько ты даришь всем вокруг.</p>
+        <p class="letter-signoff">Очень тебя люблю <span aria-hidden="true">♡</span></p>
+      </div>
+      <span class="letter-stamp" aria-hidden="true">тебе<br>от всего<br>сердца</span>
+    </section>
+
+    <section class="gallery-section" id="photos">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">любимые воспоминания</p>
+          <h2>Ты и твоё<br>солнечное настроение<span>.</span></h2>
+        </div>
+        <p class="gallery-hint">Нажми на фотографию,<br>чтобы рассмотреть поближе</p>
+      </div>
+      <div class="photo-grid photo-dial">
+        <div class="dial-center" aria-hidden="true">
+          <span>♥</span>
+          <strong>мама</strong>
+          <small>ты — моя<br>любовь</small>
+        </div>
+        <button class="photo-card photo-tall" type="button" data-caption="Пусть впереди будет ещё много счастливых приключений">
+          <img src="photos/mom-sea-swim.png" alt="Мама плавает в ярко-синем море" loading="lazy">
+          <span class="photo-caption">Море, солнце и ты</span>
+        </button>
+        <button class="photo-card photo-wide" type="button" data-caption="Вот так выглядит человек, который умеет находить красоту в каждом путешествии">
+          <img src="photos/mom-monkeys.png" alt="Мама на пляже с маленькой обезьянкой" loading="lazy">
+          <span class="photo-caption">История из путешествия</span>
+        </button>
+        <button class="photo-card" type="button" data-caption="Самая красивая улыбка — твоя">
+          <img src="photos/mom-hat-boat.png" alt="Мама в большой шляпе на фоне моря" loading="lazy">
+          <span class="photo-caption">Летний день</span>
+        </button>
+        <button class="photo-card" type="button" data-caption="Пусть таких спокойных и счастливых дней будет побольше">
+          <img src="photos/mom-hat-sea.png" alt="Мама в шляпе у прозрачного моря" loading="lazy">
+          <span class="photo-caption">Где-то у моря</span>
+        </button>
+        <button class="photo-card photo-wide" type="button" data-caption="Цветы тебе — просто потому, что ты сама как весна">
+          <img src="photos/mom-with-flower.png" alt="Мама с розовыми цветами в парке" loading="lazy">
+          <span class="photo-caption">Цветы для самой нежной</span>
+        </button>
+        <button class="photo-card" type="button" data-caption="Твоё путешествие пусть никогда не заканчивается">
+          <img src="photos/mom-palms-yellow.png" alt="Мама в светлой футболке на фоне пальм" loading="lazy">
+          <span class="photo-caption">Под пальмами</span>
+        </button>
+        <button class="photo-card" type="button" data-caption="Пусть впереди будет ещё много красивых мест и счастливых фотографий">
+          <img src="photos/mom-lake-cap.png" alt="Мама у пруда с кувшинками" loading="lazy">
+          <span class="photo-caption">Маленькое приключение</span>
+        </button>
+        <button class="photo-card photo-tall" type="button" data-caption="Куда бы ты ни отправилась, пусть рядом всегда будут радость и любовь">
+          <img src="photos/mom-palms-stripes.png" alt="Мама на отдыхе среди пальм" loading="lazy">
+          <span class="photo-caption">Счастье — в моментах</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="wishes-section">
+      <span class="wishes-flower" aria-hidden="true">✿</span>
+      <p class="eyebrow">моё самое главное пожелание</p>
+      <h2>Пусть поводов<br>для улыбки будет<br><em>бесконечно много.</em></h2>
+      <p>А если вдруг захочется обнимашек — считай, что прямо сейчас я крепко-крепко тебя обнимаю.</p>
+      <button class="hug-button" id="hug-button" type="button">Послать маме обнимашку <span aria-hidden="true">♡</span></button>
+      <p class="hug-message" id="hug-message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Сделано с любовью, специально для тебя</span>
+    <span aria-hidden="true">♥</span>
+    <a href="#">В начало ↑</a>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Фотография мамы">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Закрыть фотографию">×</button>
+    <img id="lightbox-image" alt="">
+    <p id="lightbox-caption"></p>
+  </dialog>
+</body>
+</html>
